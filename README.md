@@ -1,27 +1,19 @@
-# Xiangqi Li academic homepage
+# Xiangqi Li
 
-Static GitHub Pages site. Open `index.html` locally to preview it; no build step is required. The layout takes cues from [Seil Kang](https://seilk.github.io/) and [Jon Barron](https://jonbarron.info/), with Xiangqi Li's own content and paper method figures.
+[Academic homepage](https://lixiangqi707.github.io/) hosted on GitHub Pages.
 
-## Publish
+The site uses static HTML, CSS and JavaScript. Run `python -m http.server 8000 --bind 127.0.0.1` in the repository root for a local preview.
 
-1. Create a public repository named `lixiangqi707.github.io` under the intended GitHub account.
-2. Upload the files in this folder to the repository root.
-3. In **Settings > Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
-4. The site will appear at `https://lixiangqi707.github.io/` after GitHub Pages finishes deploying.
+## Updating the site
 
-The username is inferred from the code repositories linked by the papers. If another account hosts the site, name the repository `<username>.github.io`.
+- Edit the biography, publications, news, education and honors in `index.html`.
+- Each publication has a space-separated `data-topic` list. Use `scene` for 3D vision, `continual` for continual learning or both when applicable. Link the figure to its full-size image.
+- `style.css` controls the layout. `site.js` handles filtering, enlarged figures and the decorative point cloud. All publications and links remain accessible without JavaScript.
+- Publish by pushing to the Pages source branch, `main`.
 
-## Edit
+## Credits
 
-- Update biography, publications, news, and honors in `index.html`.
-- Update layout and colors in `style.css`.
-- Replace `assets/profile.png` with a preferred portrait if needed.
-
-## Assets and links
-
-- School marks: [Hefei University of Technology](https://en.hfut.edu.cn/ABOUT_HFUT/Logo.htm) and [Institute of Computing Technology](https://ict.cas.cn/).
-- Publication figures: cropped from the linked paper PDFs or project pages.
-- Contact icons: [Lucide](https://lucide.dev/) (ISC) and [Simple Icons](https://simpleicons.org/) (CC0).
-- Google Scholar: [author-provided personal profile](https://scholar.google.com/citations?user=4BYZ1u8AAAAJ&hl=zh-CN). The [dblp author record](https://dblp.org/pid/178/5931.html) is a separate index.
-
-Research and publication details were checked against the linked paper and project pages in November 2026. The PrePrompt project page lists KDD 2026.
+- Inter by the Inter Project Authors, distributed under the [SIL Open Font License](assets/inter-license.txt). The Latin variable webfont is from [Fontsource](https://fontsource.org/fonts/inter).
+- Contact icons from [Lucide](https://lucide.dev/) and [Simple Icons](https://simpleicons.org/).
+- Institutional marks from [ICT](https://ict.cas.cn/) and [HFUT](https://en.hfut.edu.cn/ABOUT_HFUT/Logo.htm).
+- Research figures come from the publications and project pages linked alongside them.

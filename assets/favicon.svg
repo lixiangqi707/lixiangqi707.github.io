@@ -1,1 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#1f5e91"/><text x="32" y="43" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#fff">XL</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 42">
+  <g fill="#438af1">
+    <circle cx="20" cy="3" r="1.91"/>
+    <circle cx="14.85" cy="5.8" r="1.91"/>
+    <circle cx="9.7" cy="8.6" r="1.91"/>
+    <circle cx="4.55" cy="11.4" r="1.91"/>
+    <circle cx="25.15" cy="5.8" r="1.91"/>
+    <circle cx="20" cy="8.6" r="1.91"/>
+    <circle cx="14.85" cy="11.4" r="1.91"/>
+    <circle cx="9.7" cy="14.2" r="1.91"/>
+    <circle cx="30.3" cy="8.6" r="1.91"/>
+    <circle cx="25.15" cy="11.4" r="1.91"/>
+    <circle cx="20" cy="14.2" r="1.91"/>
+    <circle cx="14.85" cy="17" r="1.91"/>
+    <circle cx="35.45" cy="11.4" r="1.91"/>
+    <circle cx="30.3" cy="14.2" r="1.91"/>
+    <circle cx="25.15" cy="17" r="1.91"/>
+    <circle cx="20" cy="19.8" r="1.91"/>
+  </g>
+  <g fill="#184997">
+    <circle cx="4.55" cy="16.6" r="1.91"/>
+    <circle cx="4.55" cy="21.57" r="1.91"/>
+    <circle cx="4.55" cy="26.54" r="1.91"/>
+    <circle cx="4.55" cy="31.51" r="1.91"/>
+    <circle cx="9" cy="19.1" r="1.91"/>
+    <circle cx="9" cy="24.07" r="1.91"/>
+    <circle cx="9" cy="29.04" r="1.91"/>
+    <circle cx="9" cy="34.01" r="1.91"/>
+    <circle cx="13.45" cy="21.6" r="1.91"/>
+    <circle cx="13.45" cy="26.57" r="1.91"/>
+    <circle cx="13.45" cy="31.54" r="1.91"/>
+    <circle cx="13.45" cy="36.51" r="1.91"/>
+    <circle cx="17.9" cy="24.1" r="1.91"/>
+    <circle cx="17.9" cy="29.07" r="1.91"/>
+    <circle cx="17.9" cy="34.04" r="1.91"/>
+    <circle cx="17.9" cy="39.01" r="1.91"/>
+  </g>
+  <g fill="#2168cb">
+    <circle cx="35.45" cy="16.6" r="1.91"/>
+    <circle cx="35.45" cy="21.57" r="1.91"/>
+    <circle cx="35.45" cy="26.54" r="1.91"/>
+    <circle cx="35.45" cy="31.51" r="1.91"/>
+    <circle cx="31" cy="19.1" r="1.91"/>
+    <circle cx="31" cy="24.07" r="1.91"/>
+    <circle cx="31" cy="29.04" r="1.91"/>
+    <circle cx="31" cy="34.01" r="1.91"/>
+    <circle cx="26.55" cy="21.6" r="1.91"/>
+    <circle cx="26.55" cy="26.57" r="1.91"/>
+    <circle cx="26.55" cy="31.54" r="1.91"/>
+    <circle cx="26.55" cy="36.51" r="1.91"/>
+    <circle cx="22.1" cy="24.1" r="1.91"/>
+    <circle cx="22.1" cy="29.07" r="1.91"/>
+    <circle cx="22.1" cy="34.04" r="1.91"/>
+    <circle cx="22.1" cy="39.01" r="1.91"/>
+  </g>
+</svg>
