@@ -38,29 +38,3 @@ if (dialog.showModal) {
         event.clientY < box.top || event.clientY > box.bottom) dialog.close();
   });
 }
-
-document.querySelector('.focus').addEventListener('click', event => {
-  if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
-    filters.querySelector('[data-filter="multimodal"]').click();
-  }
-});
-
-// Hand-authored examples of spatial relationships in assets/desk.svg.
-const examples = [
-  ['What’s behind the mug?', 'Plant'],
-  ['What lights the books from above?', 'Lamp'],
-  ['What sits just left of the mouse?', 'Keyboard']
-];
-const demo = document.querySelector('.demo');
-const next = demo.querySelector('button');
-const target = demo.querySelector('.target');
-let index = 0;
-next.hidden = false;
-next.addEventListener('click', () => {
-  index = (index + 1) % examples.length;
-  const [question, answer] = examples[index];
-  demo.querySelector('.demo-title span').textContent = '0' + (index + 1) + ' / 0' + examples.length;
-  demo.querySelector('.question').textContent = question;
-  demo.querySelector('.answer').textContent = target.querySelector('span').textContent = answer;
-  target.dataset.object = answer.toLowerCase();
-});

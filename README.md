@@ -8,7 +8,7 @@ The site uses static HTML, CSS and JavaScript. Run `python -m http.server 8000 -
 
 - Edit the biography, publications, news, education and honors in `index.html`.
 - Each publication has a space-separated `data-topic` list. Use `multimodal` for multimodal models, `scene` for 3D vision and `continual` for continual learning. Combine topics when applicable. Link the figure to its full-size image.
-- `style.css` controls the layout. `site.js` handles filtering, enlarged figures and the illustrated spatial reasoning demo. The demo pairs fixed questions with highlights over `assets/desk.svg`. All publications and links remain accessible without JavaScript.
+- `style.css` controls the layout. `site.js` handles filtering and enlarged figures. All publications and links remain accessible without JavaScript.
 - Publish by pushing to the Pages source branch, `main`.
 
 ## Credits
