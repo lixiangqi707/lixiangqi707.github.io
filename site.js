@@ -39,31 +39,28 @@ if (dialog.showModal) {
   });
 }
 
-// Project a sampled wave surface behind the portrait. Redraw only on resize.
-const surface = document.querySelector('.portrait canvas');
-function drawCloud() {
-  const ctx = surface.getContext('2d');
-  if (!ctx) return;
-  const w = surface.clientWidth, h = surface.clientHeight;
-  const ratio = Math.min(2, window.devicePixelRatio || 1);
-  surface.width = Math.round(w * ratio);
-  surface.height = Math.round(h * ratio);
-  ctx.scale(ratio, ratio);
-  const columns = Math.round(w / (h < 250 ? 5.4 : 6.8)), rows = h < 250 ? 21 : 36;
-  for (let i = 0; i <= columns; i++) {
-    for (let j = 0; j <= rows; j++) {
-      const u = i / columns, v = j / rows;
-      const wave = Math.sin(7.9*u - 2.3*v - 1.4);
-      const x = w * (u + .055*(v-.5)*Math.sin(Math.PI*u));
-      const y = h * (.43 + .39*(v-.5) + .215*wave + .055*Math.cos(13*u + 3*v));
-      const fade = Math.min(1, u*5, (1-u)*5) * Math.pow(Math.sin(Math.PI*v), .6);
-      ctx.fillStyle = v < .5 ? '#539bf4' : '#246ad0';
-      ctx.globalAlpha = (.28 + .38*v) * fade;
-      ctx.beginPath();
-      ctx.arc(x, y, (.72 + .85*v) * (h < 250 ? .74 : 1), 0, Math.PI*2);
-      ctx.fill();
-    }
+document.querySelector('.focus').addEventListener('click', event => {
+  if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+    filters.querySelector('[data-filter="multimodal"]').click();
   }
-}
-drawCloud();
-if ('ResizeObserver' in window) new ResizeObserver(drawCloud).observe(surface);
+});
+
+// Hand-authored examples of spatial relationships in assets/desk.svg.
+const examples = [
+  ['What’s behind the mug?', 'Plant'],
+  ['What lights the books from above?', 'Lamp'],
+  ['What sits just left of the mouse?', 'Keyboard']
+];
+const demo = document.querySelector('.demo');
+const next = demo.querySelector('button');
+const target = demo.querySelector('.target');
+let index = 0;
+next.hidden = false;
+next.addEventListener('click', () => {
+  index = (index + 1) % examples.length;
+  const [question, answer] = examples[index];
+  demo.querySelector('.demo-title span').textContent = '0' + (index + 1) + ' / 0' + examples.length;
+  demo.querySelector('.question').textContent = question;
+  demo.querySelector('.answer').textContent = target.querySelector('span').textContent = answer;
+  target.dataset.object = answer.toLowerCase();
+});

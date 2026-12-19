@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Xiangqi Li | ICT, Chinese Academy of Sciences</title>
-  <meta name="description" content="Xiangqi Li studies 3D scene understanding, multimodal models and continual learning at the Institute of Computing Technology, Chinese Academy of Sciences.">
+  <meta name="description" content="Xiangqi Li studies multimodal models, spatial understanding and continual learning at the Institute of Computing Technology, Chinese Academy of Sciences.">
   <link rel="canonical" href="https://lixiangqi707.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -15,7 +15,7 @@
 <a href="#publications" class="skip">Skip to publications</a>
 <header>
   <nav class="wrap" aria-label="Main">
-    <a class="brand" href="#top"><img src="assets/favicon.svg" width="35" height="38" alt="">Xiangqi Li</a>
+    <a class="brand" href="assets/profile.png" aria-label="View full portrait of Xiangqi Li"><img src="assets/profile.png" width="40" height="40" alt="">Xiangqi Li</a>
     <div class="menu">
       <a href="#research">About</a>
       <a href="#publications">Publications</a>
@@ -29,21 +29,36 @@
   <section id="research" class="intro" aria-labelledby="name">
     <div class="wrap intro-inner">
       <div class="bio">
-        <h1 id="name">Xiangqi Li</h1>
+        <div class="identity">
+          <h1 id="name">Xiangqi Li</h1>
+          <span><img src="assets/pin.svg" width="15" height="15" alt="">Beijing, China</span>
+        </div>
+        <a href="#publications" class="focus" aria-label="Explore my publications on multimodal models">Multimodal Models <span aria-hidden="true">↘</span></a>
+        <p>I study <strong>multimodal models</strong> with a focus on <strong>spatial understanding</strong> and <strong>continual learning</strong>. How can these models connect language to objects and relationships in 3D scenes? How can they learn new concepts without forgetting familiar ones?</p>
         <p>I’m a master’s student in Computer Science and Technology at the <a href="https://ict.cas.cn/">Institute of Computing Technology, Chinese Academy of Sciences</a>, advised by <a href="https://oldoc.github.io/">Zhulin An</a> and <a href="https://libo-huang.github.io/">Libo Huang</a>.</p>
-        <p>I study <strong>3D scene understanding</strong> and <strong>continual learning</strong>. How can a model answer questions using evidence from a scene? How can it recognize new objects from a few examples without forgetting familiar ones?</p>
         <div class="profiles" aria-label="Contact and profiles">
           <a href="mailto:lixiangqi24s@ict.ac.cn"><img src="assets/mail.svg" alt="" width="17" height="17">Email</a>
           <a href="https://github.com/lixiangqi707"><img src="assets/github.svg" alt="" width="17" height="17">GitHub</a>
-          <a href="https://scholar.google.com/citations?user=4BYZ1u8AAAAJ&amp;hl=zh-CN"><img src="assets/scholar.svg" alt="" width="17" height="17">Google Scholar</a>
+          <a href="https://scholar.google.com/citations?user=4BYZ1u8AAAAJ&amp;hl=zh-CN"><img src="assets/scholar.svg" alt="" width="17" height="17"><span><span class="google">Google </span>Scholar</span></a>
           <a href="https://dblp.org/pid/178/5931.html"><img src="assets/dblp.svg" alt="" width="17" height="17">dblp</a>
           <a href="https://orcid.org/0009-0001-5300-8079"><img src="assets/orcid.svg" alt="" width="17" height="17">ORCID</a>
         </div>
       </div>
-      <div class="portrait">
-        <canvas aria-hidden="true"></canvas>
-        <a href="assets/profile.png" aria-label="View full portrait of Xiangqi Li"><img src="assets/profile.png" alt="Xiangqi Li" width="214" height="214"></a>
-        <span><img src="assets/pin.svg" width="15" height="15" alt="">Beijing, China</span>
+      <div class="demo" role="group" aria-label="Illustrated spatial reasoning example">
+        <div class="scene">
+          <img src="assets/desk.svg" width="560" height="365" alt="A lamp and books sit to the left of a monitor. A plant stands behind a mug on the right. A keyboard and mouse sit in front.">
+          <div class="target" data-object="plant" aria-hidden="true"><span>Plant</span></div>
+        </div>
+        <div class="prompt">
+          <div aria-live="polite" aria-atomic="true">
+            <div class="demo-title">Spatial reasoning demo <span>01 / 03</span></div>
+            <span class="question">What’s behind the mug?</span>
+            <span class="answer sr">Plant</span>
+          </div>
+          <button type="button" hidden aria-label="Next spatial question" title="Next question">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+          </button>
+        </div>
       </div>
     </div>
   </section>
@@ -53,13 +68,14 @@
       <h2 id="pub-heading">Selected publications</h2>
       <div class="filters" role="group" aria-label="Filter by research area" hidden>
         <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="multimodal" aria-pressed="false">Multimodal models</button>
         <button type="button" data-filter="scene" aria-pressed="false">3D vision</button>
         <button type="button" data-filter="continual" aria-pressed="false">Continual learning</button>
       </div>
     </div>
     <span role="status" class="sr"></span>
     <ol class="publications">
-      <li class="pub" data-topic="scene">
+      <li class="pub" data-topic="multimodal scene">
         <a class="figure" href="assets/oif.png" aria-label="Enlarge figure for When Debiasing Relocates Shortcuts: Orthogonal Interaction Fine-Tuning for 3D Large Multimodal Models"><img src="assets/oif.png" width="1004" height="565" alt="A 3D scene illustrating how language shortcuts persist after debiasing"></a>
         <div>
           <div class="venue">ICLR 2027</div>
@@ -69,7 +85,7 @@
           <div class="resources"><a href="https://openreview.net/forum?id=oDlHpqdGpX">OpenReview<span aria-hidden="true">↗</span></a><a href="https://github.com/lixiangqi707/OIF">Project<span aria-hidden="true">↗</span></a></div>
         </div>
       </li>
-      <li class="pub" data-topic="scene">
+      <li class="pub" data-topic="multimodal scene">
         <a class="figure" href="assets/scene.png" aria-label="Enlarge figure for SceneScaffold: Active Scene-State Construction for Unified 3D Scene Understanding"><img src="assets/scene.png" width="960" height="500" alt="SceneScaffold method framework" loading="lazy"></a>
         <div>
           <div class="venue">NeurIPS 2026 <span class="spotlight">Spotlight</span></div>
