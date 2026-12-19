@@ -8,10 +8,17 @@
   <link rel="canonical" href="https://lixiangqi707.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=9217cad">
+  <link rel="stylesheet" href="style.css?v=services1">
   <script src="site.js?v=9217cad" defer></script>
 </head>
 <body id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <path id="icon-paper" d="M11 2H4v16h12V7zM11 2v5h5M7 10h6m-6 4h4"/>
+    <path id="icon-project" d="M10 10l8-8m-6 0h6v6M8 4H4Q2 4 2 6v10q0 2 2 2h10q2 0 2-2v-4"/>
+    <path id="icon-code" d="M6 5l-5 5 5 5M14 5l5 5-5 5M12 2L8 18"/>
+  </defs>
+</svg>
 <a href="#publications" class="skip">Skip to publications</a>
 <header>
   <nav class="wrap" aria-label="Main">
@@ -22,6 +29,7 @@
       <a href="#news">News</a>
       <a href="#education">Education</a>
       <a href="#honors">Honors</a>
+      <a href="#services">Services</a>
     </div>
   </nav>
 </header>
@@ -30,13 +38,13 @@
     <div class="wrap intro-inner">
       <div class="bio">
         <h1 id="name">Xiangqi Li</h1>
-        <p class="tagline">Multimodal perception in open environments<br>and continual learning</p>
+        <p class="tagline">Multimodal perception in open environments <br>and continual learning</p>
         <p>I am a master's student in Computer Science and Technology at the <a href="https://ict.cas.cn/">Institute of Computing Technology, Chinese Academy of Sciences</a>, advised by <a href="https://oldoc.github.io/">Zhulin An</a> and <a href="https://libo-huang.github.io/">Libo Huang</a>.</p>
         <p>My research focuses on <strong>multimodal perception and understanding in open environments, and continual learning for models</strong>. I work on 3D point cloud recognition, multimodal scene understanding, and knowledge retention as models encounter new categories.</p>
         <div class="profiles" aria-label="Contact and profiles">
           <a href="mailto:lixiangqi24s@ict.ac.cn"><img src="assets/mail.svg" alt="" width="17" height="17">Email</a>
           <a href="https://github.com/lixiangqi707"><img src="assets/github.svg" alt="" width="17" height="17">GitHub</a>
-          <a href="https://scholar.google.com/citations?user=4BYZ1u8AAAAJ&amp;hl=zh-CN"><img src="assets/scholar.svg" alt="" width="17" height="17">Google Scholar</a>
+          <a href="https://scholar.google.com/citations?user=4BYZ1u8AAAAJ&amp;hl=zh-CN"><img src="assets/scholar.svg" alt="" width="17" height="17"><span><span class="google">Google </span>Scholar</span></a>
           <a href="https://dblp.org/pid/178/5931.html"><img src="assets/dblp.svg" alt="" width="17" height="17">dblp</a>
           <a href="https://orcid.org/0009-0001-5300-8079"><img src="assets/orcid.svg" alt="" width="17" height="17">ORCID</a>
         </div>
@@ -50,7 +58,7 @@
 
   <section id="publications" class="wrap" aria-labelledby="pub-heading">
     <div class="section-head">
-      <h2 id="pub-heading">Selected publications</h2>
+      <h2 id="pub-heading"><svg class="section-icon" aria-hidden="true" viewBox="0 0 28 28" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path fill="#e3eef9" d="M3 6q5-2 11 1v17q-6-3-11-1zM25 6q-5-2-11 1v17q6-3 11-1z"/><path d="M7 10l3 .5M7 14l3 .5M18 10.5l3-.5M18 14.5l3-.5"/><path stroke="#b88643" d="M19 5.3v13l1.6-1.5 1.6 1V5"/></svg>Selected Publications</h2>
       <div class="filters" role="group" aria-label="Filter by research area" hidden>
         <button type="button" data-filter="all" aria-pressed="true">All</button>
         <button type="button" data-filter="multimodal" aria-pressed="false">Multimodal models</button>
@@ -67,7 +75,7 @@
           <h3><a href="https://openreview.net/forum?id=oDlHpqdGpX">When Debiasing Relocates Shortcuts: Orthogonal Interaction Fine-Tuning for 3D Large Multimodal Models</a></h3>
           <p class="authors"><strong>Xiangqi Li</strong>, Libo Huang, Jiarui Zhao, Weilun Feng, Chuanguang Yang, Zhulin An, Boyu Diao, Yongjun Xu</p>
           <p class="summary">OIF restricts corrections to interactions between language and the 3D scene, reducing the risk that a model replaces one shortcut with another.</p>
-          <div class="resources"><a href="https://openreview.net/forum?id=oDlHpqdGpX">OpenReview<span aria-hidden="true">↗</span></a><a href="https://github.com/lixiangqi707/OIF">Project<span aria-hidden="true">↗</span></a></div>
+          <div class="resources"><a href="https://openreview.net/forum?id=oDlHpqdGpX"><svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-paper"/></svg>OpenReview</a><a href="https://github.com/lixiangqi707/OIF"><svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-project"/></svg>Project</a></div>
         </div>
       </li>
       <li class="pub" data-topic="multimodal scene">
@@ -77,7 +85,7 @@
           <h3><a href="https://arxiv.org/abs/2609.33518">SceneScaffold: Active Scene-State Construction for Unified 3D Scene Understanding</a></h3>
           <p class="authors"><strong>Xiangqi Li</strong>, Libo Huang, Jiarui Zhao, Weilun Feng, Chuanguang Yang, Zhulin An, Yongjun Xu</p>
           <p class="summary">SceneScaffold organizes objects, spatial anchors and relations before a language model reasons about a 3D scene.</p>
-          <div class="resources"><a href="https://arxiv.org/abs/2609.33518">arXiv<span aria-hidden="true">↗</span></a><a href="https://github.com/lixiangqi707/SceneScaffold">Code<span aria-hidden="true">↗</span></a></div>
+          <div class="resources"><a href="https://arxiv.org/abs/2609.33518"><svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-paper"/></svg>arXiv</a><a href="https://github.com/lixiangqi707/SceneScaffold"><svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-code"/></svg>Code</a></div>
         </div>
       </li>
       <li class="pub" data-topic="scene continual">
@@ -87,7 +95,7 @@
           <h3><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/1dda18d18d5c6d1d6c40fe511ae20da7-Abstract-Conference.html">Point-UQ: An Uncertainty-Quantification Paradigm for Point Cloud Few-Shot Class Incremental Learning</a></h3>
           <p class="authors"><strong>Xiangqi Li</strong>, Libo Huang, Jiarui Zhao, Weilun Feng, Chuanguang Yang, Zhulin An, Yongjun Xu</p>
           <p class="summary">Point-UQ uses prediction uncertainty to choose between semantic classifiers and geometric prototypes when learning new point cloud categories.</p>
-          <div class="resources"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/1dda18d18d5c6d1d6c40fe511ae20da7-Abstract-Conference.html">Paper<span aria-hidden="true">↗</span></a><a href="https://github.com/lixiangqi707/Point-UQ">Code<span aria-hidden="true">↗</span></a></div>
+          <div class="resources"><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/1dda18d18d5c6d1d6c40fe511ae20da7-Abstract-Conference.html"><svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a><a href="https://github.com/lixiangqi707/Point-UQ"><svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-code"/></svg>Code</a></div>
         </div>
       </li>
       <li class="pub" data-topic="continual">
@@ -97,7 +105,7 @@
           <h3><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Representation-Steered_Incremental_Adapter-Tuning_for_Class-Incremental_Learning_with_Pre-Trained_Models_CVPR_2026_paper.html">Representation-Steered Incremental Adapter-Tuning for Class-Incremental Learning with Pre-Trained Models</a></h3>
           <p class="authors">Jiarui Zhao, Libo Huang, <strong>Xiangqi Li</strong>, Zhulin An, Chuanguang Yang, Yu Wang, Boyu Diao, Yongjun Xu</p>
           <p class="summary">RSIAT reuses one adapter across tasks so the number of trainable parameters stays fixed as new classes arrive.</p>
-          <div class="resources"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Representation-Steered_Incremental_Adapter-Tuning_for_Class-Incremental_Learning_with_Pre-Trained_Models_CVPR_2026_paper.html">Paper<span aria-hidden="true">↗</span></a><a href="https://github.com/zjrzjrz/RSIAT">Code<span aria-hidden="true">↗</span></a></div>
+          <div class="resources"><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_Representation-Steered_Incremental_Adapter-Tuning_for_Class-Incremental_Learning_with_Pre-Trained_Models_CVPR_2026_paper.html"><svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a><a href="https://github.com/zjrzjrz/RSIAT"><svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-code"/></svg>Code</a></div>
         </div>
       </li>
       <li class="pub" data-topic="continual">
@@ -107,7 +115,7 @@
           <h3><a href="https://arxiv.org/abs/2505.08586">PrePrompt: Predictive Prompting for Class Incremental Learning</a></h3>
           <p class="authors">Libo Huang, <strong>Xiangqi Li</strong>, Jiarui Zhao, Zhulin An, Chuanguang Yang, Boyu Diao, Fei Wang, Yan Zeng, Zhifeng Hao, Yongjun Xu</p>
           <p class="summary">PrePrompt uses a pretrained model’s class predictions to select prompts for each task.</p>
-          <div class="resources"><a href="https://arxiv.org/abs/2505.08586">arXiv<span aria-hidden="true">↗</span></a><a href="https://libo-huang.github.io/preprompt/">Project<span aria-hidden="true">↗</span></a></div>
+          <div class="resources"><a href="https://arxiv.org/abs/2505.08586"><svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-paper"/></svg>arXiv</a><a href="https://libo-huang.github.io/preprompt/"><svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-project"/></svg>Project</a></div>
         </div>
       </li>
       <li class="pub" data-topic="scene continual">
@@ -117,14 +125,14 @@
           <h3><a href="https://proceedings.mlr.press/v267/li25ad.html">Geometric Feature Embedding for Effective 3D Few-Shot Class Incremental Learning</a></h3>
           <p class="authors"><strong>Xiangqi Li</strong>, Libo Huang, Zhulin An, Weilun Feng, Chuanguang Yang, Boyu Diao, Fei Wang, Yongjun Xu</p>
           <p class="summary">3D-FLEG combines geometric and textual features to learn new point cloud categories from a few examples while retaining earlier ones.</p>
-          <div class="resources"><a href="https://proceedings.mlr.press/v267/li25ad.html">Paper<span aria-hidden="true">↗</span></a><a href="https://github.com/lixiangqi707/3D-FLEG">Code<span aria-hidden="true">↗</span></a></div>
+          <div class="resources"><a href="https://proceedings.mlr.press/v267/li25ad.html"><svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-paper"/></svg>Paper</a><a href="https://github.com/lixiangqi707/3D-FLEG"><svg width="15" height="15" viewBox="0 0 20 20" aria-hidden="true"><use href="#icon-code"/></svg>Code</a></div>
         </div>
       </li>
     </ol>
   </section>
 
   <section id="news" class="wrap lower" aria-labelledby="news-heading">
-    <h2 id="news-heading">News</h2>
+    <h2 id="news-heading"><svg class="section-icon" aria-hidden="true" viewBox="0 0 28 28" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path fill="#e3eef9" d="M6 4h19v17a3 3 0 0 1-3 3H5c1-1 1-2 1-3z"/><path d="M6 9H2v12q0 3 3 3M11 14h9m-9 5h7"/><path stroke="#b88643" stroke-width="2.4" d="M11 9h9"/></svg>News</h2>
     <ul class="timeline">
       <li><time datetime="2026-12">Dec 2026</time><span>Our paper <a href="https://openreview.net/forum?id=oDlHpqdGpX">OIF</a> was accepted to ICLR 2027.</span></li>
       <li><time>2026</time><span><a href="https://arxiv.org/abs/2609.33518">SceneScaffold</a> was selected for a Spotlight presentation at NeurIPS 2026.</span></li>
@@ -136,14 +144,14 @@
 
   <div class="wrap lower background">
     <section id="education" aria-labelledby="edu-heading">
-      <h2 id="edu-heading">Education</h2>
+      <h2 id="edu-heading"><svg class="section-icon" aria-hidden="true" viewBox="0 0 28 28" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M7 13v6q7 6 14 0v-6"/><path fill="#e3eef9" d="M2 10l12-6 12 6-12 6z"/><path stroke="#b88643" d="M14 10l10 2v7m-1 2 1-2 1 2"/></svg>Education</h2>
       <ul>
         <li><img src="assets/ict.png" alt="" width="54" height="54"><div><strong>Institute of Computing Technology, Chinese Academy of Sciences</strong><br>Master’s student in Computer Science and Technology</div></li>
         <li><img src="assets/hfut.png" alt="" width="54" height="54"><div><strong>Hefei University of Technology</strong><br>Bachelor’s degree</div></li>
       </ul>
     </section>
     <section id="honors" aria-labelledby="honors-heading">
-      <h2 id="honors-heading">Honors and awards</h2>
+      <h2 id="honors-heading"><svg class="section-icon" aria-hidden="true" viewBox="0 0 28 28" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path fill="#e3eef9" d="M9 16l-3 9 5-2 3 2 2-8M19 16l3 9-5-2-2 1"/><circle cx="14" cy="11" r="8" fill="white"/><path stroke="#b88643" fill="#f4dab1" stroke-width="1" d="M14 6.3l1.45 3 3.2.5-2.3 2.3.5 3.2-2.85-1.5-2.85 1.5.5-3.2-2.3-2.3 3.2-.5z"/></svg>Honors and Awards</h2>
       <ul class="timeline">
         <li><time>2026</time> National Scholarship</li>
         <li><time>2026</time> UCAS Outstanding Student</li>
@@ -152,6 +160,20 @@
       </ul>
     </section>
   </div>
+
+  <section id="services" class="wrap lower" aria-labelledby="services-heading">
+    <h2 id="services-heading"><svg class="section-icon" aria-hidden="true" viewBox="0 0 28 28" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M10 8V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><rect x="2.5" y="8" width="23" height="16" rx="2" fill="#e3eef9"/><path d="M3 13q11 6 22 0"/><rect x="12" y="14" width="4" height="4" rx=".8" stroke="#b88643" fill="#f9deb8"/></svg>Services</h2>
+    <h3>Conference Reviewer</h3>
+    <ul class="reviewing">
+      <li><span>Conference on Neural Information Processing Systems <strong>(NeurIPS)</strong></span> <time>2026</time></li>
+      <li><span>International Conference on Learning Representations <strong>(ICLR)</strong></span> <time>2027</time></li>
+      <li><span>International Conference on Artificial Intelligence and Statistics <strong>(AISTATS)</strong></span> <time>2027</time></li>
+      <li><span>IEEE International Conference on Data Mining <strong>(ICDM)</strong></span> <time>2026</time></li>
+      <li><span>ACM International Conference on Multimedia Retrieval <strong>(ICMR)</strong></span> <time>2026</time></li>
+      <li><span><strong>ACM Multimedia Asia</strong></span> <time>2026</time></li>
+      <li><span>IEEE International Conference on Acoustics, Speech, and Signal Processing <strong>(IEEE ICASSP)</strong></span> <time>2027</time></li>
+    </ul>
+  </section>
 </main>
 <footer class="wrap"><span>© <span id="year">2026</span> Xiangqi Li</span><a href="#top">Back to top ↑</a></footer>
 <dialog aria-labelledby="fig-caption">
